@@ -1,5 +1,27 @@
 # Brain Energy
 
+See further below for the original purpose of this repository. 
+More recent works have been done on the brain's energy puzzle, and lots of work are still ongoing on this topic.
+
+## The Brain’s Energy Puzzle
+
+**Symposium on Neuroscience Research (SoNR 2026)**  
+University of Waterloo | December 9, 2026
+
+- [Scientific references and research resources](SONR_2026_Brain_Energy_Puzzle_References.md)
+
+- [Presentation slides](SONR_2026_Brain_Energy_Puzzle.pdf)
+
+- [Frequently Asked Questions — The Brain’s Energy Puzzle](brain-energy_faq.md)
+
+- [The Brain’s Energy Puzzle — Extended Research Overview](brain-energy_research-overview.md): A detailed overview of the scientific findings, computational simulations, reinforcement learning, Transformer training, LLM evaluation, limitations and future research directions associated with the award-winning oral presentation at SoNR 2026, University of Waterloo.
+
+- [Memory-Efficient Modeling of Human Sensorimotor Learning: A Quantum-Inspired Approach](https://github.com/neurobiol/proposal/blob/main/README.md)
+
+
+
+## Original Purpose of this repository
+
 **Authors:** Yashine H. Goolam Hossen, Lea Gassab, T. J. A. Craddock  
 **Department of Biology, University of Waterloo**
 
